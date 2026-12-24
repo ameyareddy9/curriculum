@@ -30,7 +30,7 @@ External CSS is the most common method you will come across, and it involves cre
 <!-- index.html -->
 
 <head>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 ```
 
@@ -250,7 +250,7 @@ In general, you can't chain more than one type selector since an element can’t
 
 #### Descendant combinator
 
-Combinators allow us to combine multiple selectors differently than either grouping or chaining them, as they show a relationship between the selectors. There are four types of combinators in total, but for right now we're going to only show you the **descendant combinator**, which is represented in CSS by a single space between selectors. <span id="descendant-combinator-description">A descendant combinator will only cause elements that match the last selector to be selected if they also have an ancestor (parent, grandparent, etc.) that matches the previous selector.</span>
+Combinators allow us to combine multiple selectors differently than either grouping or chaining them, as they show a relationship between the selectors. There are four types of combinators in total, but for right now we're going to only show you the **descendant combinator**, which is represented in CSS by a single space between selectors. A descendant combinator will only cause elements that match the last selector to be selected if they also have an ancestor (parent, grandparent, etc.) that matches the previous selector.
 
 So something like `.ancestor .child` would select an element with the class `child` if it has an ancestor with the class `ancestor`. Another way to think of it is that `child` will only be selected if it is nested inside `ancestor`, regardless of how deep that nesting is. Take a quick look at the example below and see if you can tell which elements would be selected based on the CSS rule provided:
 
@@ -334,7 +334,7 @@ img {
 
 For example, if an image's original size was 500px height and 1000px width, using the above CSS would result in a height of 250px.
 
-These properties work in conjunction with the height and width attributes in the HTML. It’s best to include both of these properties and the HTML attributes for image elements, even if you don’t plan on adjusting the values from the image file’s original ones. When these values aren’t included, if an image takes longer to load than the rest of the page contents, it won’t take up any space on the page at first but will suddenly cause a drastic shift of the other page contents once it does load in. Explicitly stating a `height` and `width` prevents this from happening, as space will be “reserved” on the page and appear blank until the image loads.
+You won't always be writing separate CSS rules for every image, however. You will often find yourself writing more generic rules that can apply to multiple `<img>` elements. Therefore, these properties often work in conjunction with the `height` and `width` attributes of the `<img>` element(s) in the HTML. Those attributes give the browser details of the image in advance, which allows it to calculate the aspect ratio and use it alongside any CSS applied (such as above) to reserve the correct amount of space before the image has fully loaded. Otherwise, it can lead to "layout shift" when space is only created for the image after it has fully loaded.
 
 ### Additional methods for adding CSS to HTML
 
@@ -400,14 +400,3 @@ If you need to add a *unique* style for a *single* element, this method can work
     Note: Solutions for these exercises can be found in the `solution` folder of each exercise.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What is the syntax for class and ID selectors?](#class-selectors)
-- [How would you apply a single rule to two different selectors?](#the-grouping-selector)
-- [Given an element that has an id of `title` and a class of `primary`, how would you use both attributes for a single rule?](#chaining-selectors)
-- [What does the descendant combinator do?](#descendant-combinator-description)
-- [What are the names of the three ways to add CSS to HTML?](#adding-css-to-html)
-- [What are the main differences between the three ways of adding CSS to HTML?](#additional-methods-for-adding-css-to-html)

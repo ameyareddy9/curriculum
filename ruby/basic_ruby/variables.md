@@ -42,14 +42,14 @@ age = age + 4
 age #=> 22
 ```
 
-Because this is a common scenario, <span id="add-assignment-operator">Ruby provides a nice shorthand assignment operator for doing this: `+=`</span>.
+Because this is a common scenario, Ruby provides a nice shorthand assignment operator for doing this: `+=`.
 
 ```ruby
 age = 18
 age += 4 #=> 22
 ```
 
-<span id="non-add-assignment-operators">There are similar assignment operators for all the common math operators</span>:
+There are similar assignment operators for all the common math operators:
 
 ```ruby
 age = 18
@@ -114,7 +114,7 @@ This example may be hard to completely understand at this point in the lesson. T
 
 <div class="lesson-content__panel" markdown="1">
 
-1. Read the [Variables](https://launchschool.com/books/ruby/read/variables) chapter from LaunchSchool's brilliant *Introduction to Programming With Ruby*. As indicated in this article, remember that you should not use `$global_variables`. Additionally, `@@class_variables` are rarely needed and easily misused.
+1. Read and do the exercises at the end for the [Variables](https://launchschool.com/books/ruby/read/variables) chapter from LaunchSchool's brilliant *Introduction to Programming With Ruby*. As indicated in this article, remember that you should not use `$global_variables`. Additionally, `@@class_variables` are rarely needed and easily misused.
 1. Read through these short, to-the-point variable lessons by Ruby Monstas:
       - [Overview of Variables](http://ruby-for-beginners.rubymonstas.org/variables.html)
       - [Reusing Variable Names](http://ruby-for-beginners.rubymonstas.org/variables/reusing_names.html)
@@ -122,15 +122,3 @@ This example may be hard to completely understand at this point in the lesson. T
 1. Use IRB in your command line or an appropriate online REPL environment and try naming some variables and assigning values to them. Don't worry so much about good naming conventions at this stage. Instead, experiment with different variable names and see what is valid. Try using symbols or numbers in your variable names. Try assigning a variable to another variable and observe the behavior when using `upcase!`, as in the example above. If you come across anything quirky, Google it to find out why it happened.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What is a variable?](#introduction)
-- [How do you assign a value or an expression to a variable?](#declaring-a-variable)
-- [What does the `+=` assignment operator do?](#add-assignment-operator)
-- [What does the `-=` assignment operator do?](#non-add-assignment-operators)
-- [What does the `*=` assignment operator do?](#non-add-assignment-operators)
-- [What does the `/=` assignment operator do?](#non-add-assignment-operators)
-- [What are the variable naming conventions?](#how-to-name-variables)

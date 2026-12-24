@@ -21,7 +21,7 @@ This section contains a general overview of topics that you will learn in this l
 Depending on what kind of work you're doing, you might end up working more with pieces of text rather than numbers. A **string** is a piece of text... and is a fundamental building block of the language.
 
 1. Read and code along with this [MDN tutorial on strings in JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Strings). Skip the `Concatenation in context` section, as it covers concepts we will cover in a later lesson on DOM Manipulation.
-1. Go through [the W3Schools lesson on string methods](https://www.w3schools.com/js/js_string_methods.asp) to learn a bit more about what you can do with strings. A **method** is a bit of functionality built into the language or specific data types.
+1. Go through [the W3Schools lesson on string methods](https://www.w3schools.com/js/js_string_methods.asp) to learn a bit more about what you can do with strings. A **method** is a bit of functionality built into specific data types.
 1. There are many more built-in string methods than what the previous resource showed. You don't need to read through this let alone memorize things, but you ought to be aware of the [MDN documentation for strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String). You'll find much more information about strings here as well as an exhaustive reference of built-in methods, so bookmark it!
 
 ### Conditionals
@@ -42,7 +42,8 @@ To give you a good bit of practice, we have created JavaScript exercises for you
 
 Be sure to follow the order presented here. Read all the directions, watch the terminal, and read all the errors.
 
-1. Follow the [instructions in the README of our `javascript-exercises` repository](https://github.com/TheOdinProject/javascript-exercises#how-to-use-these-exercises) to set up your local environment. Once you have forked the repository, cloned it and installed Jest, review each README file prior to completing the following exercises in order (which are all in the `foundations/` directory):
+1. Follow the [instructions in the README of our `javascript-exercises` repository](https://github.com/TheOdinProject/javascript-exercises#how-to-use-these-exercises) to set up your local environment.
+1. Once you have forked the repository, cloned it and installed Jest, navigate to the [JavaScript exercises repository's `foundations/data_types_and_conditionals`](https://github.com/TheOdinProject/javascript-exercises/tree/main/foundations/data_types_and_conditionals) directory. Review each README file prior to completing the following exercises in order:
     - `01_helloWorld` (This exercise is intentionally very beginner-friendly to ensure that you have everything set up properly!)
     - `02_addNumbers`
     - `03_numberChecker`
@@ -52,25 +53,3 @@ Be sure to follow the order presented here. Read all the directions, watch the t
 Note: Solutions for these exercises can be found in the `solution` folder of each exercise.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What are the eight data types in JavaScript?](https://javascript.info/types#summary)
-- [Which data type is NOT primitive?](https://javascript.info/types#objects-and-symbols)
-- [What is the relationship between null and undefined?](https://javascript.info/types#the-null-value)
-- [What is the difference between single, double, and backtick quotes for strings?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Strings#single_quotes_double_quotes_and_backticks)
-- [What is the term for joining strings together?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Strings#embedding_javascript)
-- [Which type of quote lets you embed variables/expressions in a string?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Strings#embedding_javascript)
-- [How do you embed variables/expressions in a string?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Strings#embedding_javascript)
-- [How do you use escape characters in a string?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Strings#including_quotes_in_strings)
-- [What is the difference between the slice/substring string methods?](https://www.w3schools.com/js/js_string_methods.asp)
-- [What are the three logical operators, and what do they stand for?](http://javascript.info/logical-operators)
-- [What are the comparison operators?](https://javascript.info/comparison)
-- [What are truthy and falsy values?](https://javascript.info/ifelse#boolean-conversion)
-- [What are the falsy values in JavaScript?](https://javascript.info/ifelse#boolean-conversion)
-- [What is the syntax for an if/else conditional?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/conditionals#basic_if...else_syntax)
-- [What is the syntax for a switch statement?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/conditionals#switch_statements)
-- [What is the syntax for a ternary operator?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/conditionals#ternary_operator)
-- [What is nesting?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/conditionals#nesting_if...else)

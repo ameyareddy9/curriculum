@@ -24,9 +24,9 @@ Here, the value of `color` is the function `rgb()`, which accepts arguments in t
 
 Unlike programming languages you’ll use in TOP, CSS does not allow us to create our own functions. Instead, the language comes bundled with a list of premade functions that will help you solve the most common styling problems.
 
-Besides defining colors, <span id='responsive-design-knowledge-check'>there are several CSS functions that are useful when designing a website’s layout and sizing<span>. These become important when thinking about responsive design.
+Besides defining colors, there are several CSS functions that are useful when designing a website’s layout and sizing. These become important when thinking about responsive design.
 
-Let’s go over a few of these functions: <span id='function-names-knowledge-check'>`calc()`, `min()`, `max()`, and `clamp()`.</span>
+Let’s go over a few of these functions: `calc()`, `min()`, `max()`, and `clamp()`.
 
 ### calc()
 
@@ -126,12 +126,12 @@ h1 {
 ```
 
 1. the minimum value `1.5rem`
-1. the scaling value `5vw`
+1. the preferred value `5vw`
 1. the maximum value `3rem`
 
-The `clamp()` CSS function uses these values to set the minimum value, scaling value and maximum value. In the above example, this would mean the minimum acceptable font-size would be `1.5rem` and the maximum would be `3rem`.
+The `clamp()` CSS function uses these values to set the minimum value, preferred value and maximum value. In the above example, this would mean the minimum acceptable font-size would be `1.5rem` and the maximum would be `3rem`.
 
-A font-size of `5vw` is set in-between. The value `5vw` allows the font-size to scale according to the viewport's width, but the size is restricted by the minimum and maximum values we've set.
+A font-size of `5vw` is set in-between. The value `5vw` allows the font-size to scale according to the viewport's width, but the size is restricted by the minimum and maximum values we've set. In essence, it'll try to set the font-size to whatever `5vw` would be but will not let it go below `1.5rem` or above `3rem`.
 
 ### Assignment
 
@@ -141,11 +141,3 @@ A font-size of `5vw` is set in-between. The value `5vw` allows the font-size to 
 1. Have a more in-depth look at the [`min`, `max` and `clamp` CSS functions](https://web.dev/min-max-clamp/) in action.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What are the four CSS math functions we covered above?](#function-names-knowledge-check)
-- [How do we use CSS math functions in our CSS?](#what-is-a-function-and-how-are-they-used-in-css)
-- [How can CSS functions help make websites and applications more responsive?](#responsive-design-knowledge-check)

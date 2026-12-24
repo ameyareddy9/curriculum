@@ -1,3 +1,6 @@
+<!-- TODO: Restructure to conform to style guide -->
+<!-- markdownlint-disable TOP004 -->
+
 ### Introduction
 
 Interviewing is right up there with public speaking in the hierarchy of fears for most people.  Not only are you performing for someone else but they're actively judging you the whole time... yikes!
@@ -57,11 +60,10 @@ You'll need to read up on a variety of things that weren't focused on in the pre
 ### Links
 
 - [Peerfect.net](https://peerfect.net/) free online practice for behavioral, technical, and coding mock interviews with peers.
-- [Exponent.com](https://www.tryexponent.com/practice?ref=pramp&utm_source=pramp&utm_campaign=pramp_banner) allows you to prepare for coding interviews and practice your coding skills with peers.
+- [aced.io](https://www.aced.io/practice) allows you to prepare for coding interviews and practice your coding skills with peers.
 - [Interviewing.io](http://interviewing.io/) gives you a chance to practice tech screens anonymously online.
 - [Interview Tips](http://www.interviewcake.com/tips-and-tricks)
-- [How to Ace Your Technical Interview](http://insights.dice.com/2014/10/12/ace-technical-interview/)
-- [How You Can Stand Out in Your Next Web Developer Interview](http://blog.udacity.com/2015/01/how-to-stand-out-in-your-web-developer-interview.html)
+- [How You Can Stand Out in Your Next Web Developer Interview](https://www.udacity.com/blog/how-to-stand-out-in-your-web-developer-interview/)
 - [Post on The Interview](https://martincmartin.com/2010/01/08/finding-a-job-youll-love-the-interview/)
 - Read [40 Key Computer Science Concepts Explained In Layman’s Terms](https://web.archive.org/web/20220901190653/http://carlcheo.com/compsci)
 - [Google's Guide for Technical Development](https://www.google.com/about/careers/students/guide-to-technical-development.html) (advanced)
@@ -127,12 +129,3 @@ Once you have an offer, you can check it against fair market rate by asking othe
 - [Talent](https://www.talent.com/salary)
 
 Finally, if a recruiter has reached out to you, it can also be helpful to ask what the budget for the role is up front. However, this must be done tactfully. If you have not been asked your compensation expectations and have not been told the budget up front in the initial message, it can be a great way to understand if both parties are wasting each other's time, but do keep in mind that asking must be done in a respectful manner. It can be helpful to phrase this ask by saying, "Is there an allocated salary range for the role?". Sometimes they may reply that the salary is based on experience, so do keep in mind your range as you move through the interview process!  
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What is the purpose of a phone screen?](#the-phone-screen)
-- [What strategies can you use to succeed in a technical interview?](#the-tech-interview)
-- [How should you approach a take-home technical challenge?](#the-tech-challenge)
-- [How to approach compensation discussions?](#a-note-on-compensation)

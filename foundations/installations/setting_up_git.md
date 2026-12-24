@@ -22,7 +22,7 @@ This section contains a general overview of topics that you will learn in this l
 
 #### Install Git
 
-1. Depending on the OS you are running, following the appropriate Git installation guide below:
+1. Depending on the OS you are running, follow the appropriate Git installation guide below:
    - [Linux](https://github.com/TheOdinProject/curriculum/tree/main/foundations/installations/installation_guides/git/linux.md "Linux Git installation")
    - [macOS](https://github.com/TheOdinProject/curriculum/tree/main/foundations/installations/installation_guides/git/macos.md "macOS Git installation")
    - [ChromeOS](https://github.com/TheOdinProject/curriculum/tree/main/foundations/installations/installation_guides/git/chromeos.md "ChromeOS Git installation")
@@ -49,9 +49,11 @@ This section contains a general overview of topics that you will learn in this l
 
       </div>
 
+   1. **(Optional) Link your GitHub account to your Discord profile:** In Discord, click the gear icon to the right of your username to open `User Settings`. In the left sidebar, go to `Connected Apps` > `Connections`, then click the GitHub icon. In the new tab that opens, click "Allow Access", then, back in Discord, make sure "Display on profile" is toggled on. This will allow others to see what you're working on and vice versa!
+
 1. For Git to work properly, we need to let it know who we are so that it can link a local Git user (you) to GitHub. When working on a team, this allows people to see what you have committed and who committed each line of code.
 
-   The commands below will configure Git. Be sure to enter your own information inside the quotes (but include the quotation marks!) - if you chose to keep your email private on GitHub, use your special private GitHub email from step 1.
+   The commands below will configure Git. Be sure to enter your own information inside the quotes (but include the quotation marks!) - if you chose to keep your email private on GitHub, use your special private GitHub email from step 1. For ease of use throughout the curriculum, all Git configuration commands will be run globally using the `--global` flag. This means these settings will automatically apply to all your Git repositories on this computer.
 
    ```bash
    git config --global user.name "Your Name"
@@ -90,7 +92,7 @@ This section contains a general overview of topics that you will learn in this l
 
    </div>
 
-1. <span id="ssh-key"></span>Create an SSH key, which is a cryptographically secure identifier. It's like a really long password used to identify your machine. GitHub uses SSH keys to allow you to upload to your repository without having to type in your username and password every time.
+1. Create an SSH key, which is a cryptographically secure identifier. It's like a really long password used to identify your machine. GitHub uses SSH keys to allow you to upload to your repository without having to type in your username and password every time.
 
    <div class="lesson-note" markdown="1">
 
@@ -145,11 +147,3 @@ Let us know how it went! You've completed the basic installations section, good 
 You probably felt like you were way in over your head, and you probably didn't understand much of what you were doing. That's 100% normal. Hang in there. You can do this! And we've got your back.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What is Git?](#introduction)
-- [What is GitHub?](#introduction)
-- [What authentication method are we setting up with Git: SSH or HTTPS?](#ssh-key)

@@ -28,28 +28,6 @@ fetch("https://picsum.photos/v2/list")
 
 We're making a request to the Picsum API to retrieve an image, and then setting that URL to the src of an `<img>` element.
 
-<div class="lesson-note" markdown="1">
-
-#### Including an identification header
-
-Some APIs might require clients to identify their traffic. When this is the case, you can do it by including a custom identifier header, such as a `User-Agent` or any other identifier the API owner specifies inside the request options. This is the same process for adding any other header.
-
-```javascript
-const image = document.querySelector("img");
-fetch("https://picsum.photos/v2/list", {
-  headers: {
-    "User-Agent": "the-odin-project"
-  }
-})
-  .then((response) => response.json())
-  .then((response) => {
-    image.src = response[0].download_url;
-  })
-  .catch((error) => console.error(error));
-```
-
-</div>
-
 ### Using fetch in React components
 
 Now, let's take a look at how we can incorporate `fetch` into a React component, similar to our previous example. One common use case is to fetch data from an API when a component mounts, so that the data can be displayed on screen.
@@ -63,11 +41,7 @@ const Image = () => {
   const [imageURL, setImageURL] = useState(null);
 
   useEffect(() => {
-    fetch("https://picsum.photos/v2/list", {
-      headers: {
-        "User-Agent": "the-odin-project"
-      }
-    })
+    fetch("https://picsum.photos/v2/list")
     .then((response) => response.json())
     .then((response) => setImageURL(response[0].download_url))
     .catch((error) => console.error(error));
@@ -120,11 +94,7 @@ And finally, to assign `error` a value when a request fails, we'll add a conditi
 
 ```jsx
 useEffect(() => {
-  fetch("https://picsum.photos/v2/list", {
-    headers: {
-      "User-Agent": "the-odin-project"
-    }
-  })
+  fetch("https://picsum.photos/v2/list")
     .then((response) => {
       if (response.status >= 400) {
         throw new Error("server error");
@@ -157,11 +127,7 @@ const Image = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("https://picsum.photos/v2/list", {
-      headers: {
-        "User-Agent": "the-odin-project"
-      }
-    })
+    fetch("https://picsum.photos/v2/list")
       .then((response) => {
         if (response.status >= 400) {
           throw new Error("server error");
@@ -202,11 +168,7 @@ const useImageURL = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("https://picsum.photos/v2/list", {
-      headers: {
-        "User-Agent": "the-odin-project"
-      }
-    })
+    fetch("https://picsum.photos/v2/list")
       .then((response) => {
         if (response.status >= 400) {
           throw new Error("server error");
@@ -274,11 +236,3 @@ You've already tasted the complexity of data fetching in this lesson. Each reque
 1. Read [How to fetch data in React with performance in mind](https://www.developerway.com/posts/how-to-fetch-data-in-react) to learn more about efficiently handling fetch requests in React components.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [How can you fetch data from an API in React?](#using-fetch-in-react-components)
-- [Why should you manually throw errors in fetch requests?](#handling-errors)
-- [How can you avoid waterfalling requests?](#managing-multiple-fetch-requests)

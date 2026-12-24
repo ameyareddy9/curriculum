@@ -20,7 +20,7 @@ The word "scoping" essentially asks, "Where is a certain variable available to m
 
 Before ECMAScript 6, JavaScript had a single keyword to declare a variable, `var`. These variables can be redefined and updated, and are said to be defined within the **function scope**, meaning, they are only available within the function they are declared in.
 
-In ECMAScript 6, the keywords `let` and `const` were introduced. While `var` variables were function scoped, these allow you to define variables that are **block scoped** - basically, scoping the variable to only be available within the closest set of `{ curly braces }` in which it was defined. These braces can be those of a `for` loop, `if-else` condition, or any other similar construct, and are called, a block. Let's see an example to sum this all up.
+In ECMAScript 6, the keywords `let` and `const` were introduced. While `var` variables are function scoped, `let` and `const` allow you to define variables that are **block scoped** - basically, scoping the variable to only be available within the closest set of `{ curly braces }` in which it was defined. These braces can be those of a `for` loop, `if-else` condition, or any other similar construct, and are called a block. Let's see an example to sum this all up.
 
 ```javascript
 // This is a global variable
@@ -378,19 +378,6 @@ But then why not just write the factory function then call it once? Why bother w
 
 1. Read [Wes Bos' article on scope](https://wesbos.com/javascript/03-the-tricky-bits/scope).
 1. Read [Wes Bos' article on closures](https://wesbos.com/javascript/03-the-tricky-bits/closures).
-1. Read [MDN's guide on closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures).
+1. Read [MDN's guide on closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures) (ignore ES6 modules for now; we’ll talk about them in a future lesson).
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [How does scope work in JavaScript?](#scoopfuls-of-scopes)
-- [What are closures?](#closures-arent-scary)
-- [What common issues can you face when working with constructors?](#so-whats-the-matter-with-constructors)
-- [What are private variables in factory functions and how can they be useful?](#private-variables-and-functions)
-- [How can we compose with factory functions?](#composition-with-factories)
-- [How does the module pattern work?](#the-module-pattern)
-- [What does IIFE stand for and what are they?](#iifes)
-- [How do factory functions help with encapsulation?](#using-iifes-to-implement-the-module-pattern)

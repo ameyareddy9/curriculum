@@ -291,7 +291,7 @@ node db/populatedb.js <production-db-url>
 1. Update the above project we've been working on.
     1. Implement environment variables for db connection information.
     1. Add search functionality via query parameters on the index route. For example, `GET /?search=sup` should return all usernames containing `sup`. DON'T implement this in JavaScript, search should be done in SQL.
-    1. Add a new route `GET /delete` to delete all usernames from the db.
+    1. Add a new route `GET /delete`. This should display a page with a form asking the user to confirm that they want to delete all usernames from the database. Submitting the form should send a `POST /delete` request that deletes all usernames.
 1. In our previous Mini Message Board project, we implemented ephemeral messages using an array i.e. the messages would reset when server restarted. We want data persistence. Go back to this project and implement it with a PostgreSQL db and `pg`.
    - Deploy a new db on a hosting service you choose, and obtain its connection information.
    - Create a `messages` table, populate it with data if you wish. This should be done via a script.
@@ -299,13 +299,3 @@ node db/populatedb.js <production-db-url>
    - While you're at it, add appropriate server-side validation for user input as well.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [How do you create a db and table via PostgreSQL shell?](#setting-up-the-db)
-- [What is node-postgres and how do you use it?](#using-node-postgres-in-express)
-- [When should you use a client or a pool in pg?](#querying-with-pg)
-- [How would you integrate db query functions in your Express app?](#querying-with-pg)
-- [How would you populate the db via a script?](#populate-the-db-via-a-script)

@@ -58,8 +58,8 @@ Another facet of this is related to your web presence -- don't be afraid to prod
 
 1. Learn why GitHub is so important:  
 
-   - Read [**A Programmer's Portfolio**](https://blog.codinghorror.com/a-programmers-portfolio/), to understand how showing your actual code is more powerful than relying on a resume to prove your skills.  
-   - The article [**The Power of a Programming Portfolio**](http://grokcode.com/58/the-power-of-a-programming-portfolio/) describes how a portfolio can help you stand out.  
+   - Read [**The Power of a Programming Portfolio**](http://grokcode.com/58/the-power-of-a-programming-portfolio/), to understand how showing your actual code is more powerful than relying on a resume to prove your skills, and how a portfolio can help you stand out.
+   - The article [**The Importance of Portfolio Building for Web Developers**](https://www.csinow.edu/blog/the-importance-of-portfolio-building-for-web-developers/) provides another viewpoint on why building a portfolio is important and goes a little more in depth on how you should build it.
    - According to [**Your GitHub Portfolio**](http://www.forbes.com/sites/anthonykosner/2012/10/20/software-engineers-are-in-demand-and-github-is-how-you-find-them/) from Forbes, GitHub is a central hiring tool that lets employers see your code.  
 
 1. Read articles on how to brand yourself:
@@ -72,13 +72,6 @@ Another facet of this is related to your web presence -- don't be afraid to prod
 1. "How to Win Friends and Influence People" is a classic that relates to business and networking but is applicable to all facets of the social world around you. If you're interested, here's a [summary of the book](https://fs.blog/how-to-win-friends-and-influence-people/ "summary of How to Win Friends and Influence People") that covers all the points we think are important.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [Why is it important to build a portfolio of work as you prepare for your job search?](#build-a-portfolio)
-- [What steps can you take to improve your web presence before potential employers search for you online?](#clean-up-your-web-presence-and-have-one)
 
 ### Additional resources
 

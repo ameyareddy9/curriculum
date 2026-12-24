@@ -60,14 +60,6 @@ This lesson includes recommendations, not the "right" or "wrong" way of using Fl
 
 1. This video by Kevin Powell demonstrates [real-world use cases for Grid and Flexbox](https://www.youtube.com/watch?v=3elGSZSWTbM).
 
-1. Read up on [when to use Grid or Flexbox and why](https://webdesign.tutsplus.com/flexbox-vs-css-grid-which-should-you-use--cms-30184a).
+1. Read up on [when to use Grid or Flexbox and why](https://webdesign.tutsplus.com/flexbox-vs-css-grid-which-should-you-use--cms-30184a). Despite what this article claims, Flexbox does support the `gap` property as you saw in earlier Flexbox lessons.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [When might you use Flexbox over Grid?](#content-first-vs-layout-first-design)
-- [When might you use Grid over Flexbox?](#content-first-vs-layout-first-design)
-- [When might you use the two of these tools together?](#combining-flexbox-and-grid)

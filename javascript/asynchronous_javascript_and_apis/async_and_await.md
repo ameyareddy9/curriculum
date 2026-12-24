@@ -130,7 +130,7 @@ Remember the Giphy API practice project? (If not, you should go back and complet
 ```javascript
 <script>
   const img = document.querySelector('img');
-  fetch('https://api.giphy.com/v1/gifs/translate?api_key=YOUR_KEY_HERE&s=cats')
+  fetch('https://api.giphy.com/v1/gifs/random?api_key=YOUR_KEY_HERE&tag=cats')
     .then(function(response) {
       return response.json();
     })
@@ -150,7 +150,7 @@ Since `await` does not work in the top level of a non-module script, we will hav
   const img = document.querySelector('img');
 
   async function getCats() {
-    fetch('https://api.giphy.com/v1/gifs/translate?api_key=YOUR_KEY_HERE&s=cats')
+    fetch('https://api.giphy.com/v1/gifs/random?api_key=YOUR_KEY_HERE&tag=cats')
       .then(function(response) {
         return response.json();
       })
@@ -171,7 +171,7 @@ Now that we have a function that is asynchronous, we can then start refactoring 
   const img = document.querySelector('img');
 
   async function getCats() {
-    const response = await fetch('https://api.giphy.com/v1/gifs/translate?api_key=YOUR_KEY_HERE&s=cats');
+    const response = await fetch('https://api.giphy.com/v1/gifs/random?api_key=YOUR_KEY_HERE&tag=cats');
     response.json().then(function(response) {
       img.src = response.data.images.original.url;
     }).catch(function(error) {
@@ -188,7 +188,7 @@ Since `response` is still the same object we have passed to the `.then()` block 
   const img = document.querySelector('img');
 
   async function getCats() {
-    const response = await fetch('https://api.giphy.com/v1/gifs/translate?api_key=YOUR_KEY_HERE&s=cats');
+    const response = await fetch('https://api.giphy.com/v1/gifs/random?api_key=YOUR_KEY_HERE&tag=cats');
     const catData = await response.json();
     img.src = catData.data.images.original.url;
   }
@@ -203,7 +203,7 @@ For error handling, instead of chaining a `.catch()` method, we would need a `tr
 
   async function getCats() {
     try {
-      const response = await fetch('https://api.giphy.com/v1/gifs/translate?api_key=YOUR_KEY_HERE&s=cats');
+      const response = await fetch('https://api.giphy.com/v1/gifs/random?api_key=YOUR_KEY_HERE&tag=cats');
       const catData = await response.json();
       img.src = catData.data.images.original.url;
     } catch (error) {
@@ -221,7 +221,7 @@ To use this function, we just need to call it with `getCats()` in our code.
 
   async function getCats() {
     try {
-      const response = await fetch('https://api.giphy.com/v1/gifs/translate?api_key=YOUR_KEY_HERE&s=cats');
+      const response = await fetch('https://api.giphy.com/v1/gifs/random?api_key=YOUR_KEY_HERE&tag=cats');
       const catData = await response.json();
       img.src = catData.data.images.original.url;
     } catch (error) {
@@ -242,13 +242,3 @@ This code will behave exactly like the code from the last lesson; it just looks 
 1. Watch this [Async and Await video by Wes Bos](https://www.youtube.com/watch?v=9YkUCxvaLEk) for a good overview on async/await and its purpose, along with a special trick.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What does the `async` keyword do?](#the-async-keyword)
-- [What does the `await` keyword do?](#the-await-keyword)
-- [What is returned from an `async` function?](https://javascript.info/async-await#summary)
-- [What happens when an error is thrown inside an `async` function?](https://javascript.info/async-await#error-handling)
-- [How can you handle errors inside an `async` function?](https://javascript.info/async-await#error-handling)

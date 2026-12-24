@@ -293,32 +293,16 @@ This was a lot of material, but you should have a healthy appreciation for the b
 #### Querying basics
 
 1. Read the first 6 sections of the [Rails Guide on Active Record Querying](http://guides.rubyonrails.org/active_record_querying.html) for a more basic overview of query functions. Don't worry too much about batching and `#find_each`.
-1. Read section 20 of the same Rails guide for a brief look at [using `exists?`, `any?` and `many?`](https://guides.rubyonrails.org/active_record_querying.html#existence-of-objects).
-1. Read sections 7 and 21 to learn about [grouping and aggregate functions](https://guides.rubyonrails.org/active_record_querying.html#grouping).
-1. Skim section 8 to learn about [overriding conditions](https://guides.rubyonrails.org/active_record_querying.html#overriding-conditions).
-1. Read section 12 of the same Rails guide to see how Rails lets you play with [joining tables together](https://guides.rubyonrails.org/active_record_querying.html#joining-tables).
-1. Read section 18 of the same Rails guide for a quick look at [the helpful `find_or_create_by` methods](https://guides.rubyonrails.org/active_record_querying.html#find-or-build-a-new-object).
+1. Read sections 10 and 19 to learn about [grouping and aggregate functions](https://guides.rubyonrails.org/active_record_querying.html#grouping-records).
+1. Skim section 11 to learn about [overriding clauses](https://guides.rubyonrails.org/active_record_querying.html#overriding-clauses).
+1. Read section 15 of the same Rails guide to see how Rails lets you play with [joining tables together](https://guides.rubyonrails.org/active_record_querying.html#joining-tables).
 
 #### Advanced querying
 
-1. Read section 14 in the [Rails Guide on Querying](https://guides.rubyonrails.org/active_record_querying.html#scopes) for a look at scopes. Again, you don't necessarily need to memorize all the details of scopes, but you should understand the concept and when it might be useful.
+1. Read section 17 in the [Rails Guide on Active Record Querying](https://guides.rubyonrails.org/active_record_querying.html#scopes) for a look at scopes. Again, you don't necessarily need to memorize all the details of scopes, but you should understand the concept and when it might be useful.
 1. Read [How to Use Enums in Rails](https://blog.saeloun.com/2022/01/05/how-to-use-enums-in-rails/).
-1. Read section 19 “Finding by SQL” of the same Rails guide for a look at [using SQL directly to query](http://guides.rubyonrails.org/active_record_querying.html#finding-by-sql).
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [How does lazy evaluation help make Active Record more efficient?](#relations-and-lazy-evaluation)
-- [How do you check whether a database already contains a record?](#checking-for-existence)
-- [What is the difference between a `#where` query and a `#find` query?](#more-assorted-querying-knowledge)
-- [How do you join tables together in Rails?](#joins)
-- [What is an example of an N+1 query?](#n1-queries-and-eager-loading)
-- [What method is used to deal with an N+1 query?](#n1-queries-and-eager-loading)
-- [When would you use a class method in place of a scope?](#scopes)
-- [When should you consider using enums?](#why-use-enums)
 
 ### Additional resources
 

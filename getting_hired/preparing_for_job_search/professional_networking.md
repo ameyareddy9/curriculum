@@ -48,7 +48,7 @@ Your network will take time to build. The sooner you start to make connections, 
 
 ### Informational interview
 
-A great way to find out reliable information, quickly, is through [informational interviews](https://blog.get-merit.com/break-into-tech-with-informational-interviewing/). An informational interview is the formal name for a chat with someone who is in a position you want to be in, or are interested in learning about. You get to ask them questions, such as "What path did you take to get to this point?", "What do you do in a typical work day?", "What advice would you give to someone like me?", and "Tell me about the challenges you face in your role". The questions you ask should help you find out if a particular role or company is the right fit for you and if you need to make any adjustments in your strategy. It is also a solid way to connect with the person you are "interviewing" and it would be wise to add them to your network thereafter (e.g., LinkedIn).
+A great way to find out reliable information, quickly, is through [informational interviews](https://web.archive.org/web/20230127115303/https://blog.get-merit.com/break-into-tech-with-informational-interviewing/). An informational interview is the formal name for a chat with someone who is in a position you want to be in, or are interested in learning about. You get to ask them questions, such as "What path did you take to get to this point?", "What do you do in a typical work day?", "What advice would you give to someone like me?", and "Tell me about the challenges you face in your role". The questions you ask should help you find out if a particular role or company is the right fit for you and if you need to make any adjustments in your strategy. It is also a solid way to connect with the person you are "interviewing" and it would be wise to add them to your network thereafter (e.g., LinkedIn).
 
 ### Build genuine connections
 
@@ -87,22 +87,6 @@ Your time is limited and your options are endless. So, you should understand wha
     - [LinkedIn](https://www.linkedin.com/) - your profile acts like your virtual resume and first impressions are important. Put some time into [optimizing your profile](https://www.samanthaming.com/blog/tips-to-optimize-your-linkedin-profile-for-developers/). Then start following companies you would like to work at or find interesting, and individuals you can learn from. Engage with their content with questions and comments and consider creating your own content about your developer journey. Connect with people who engage with you and aim to make these connections genuine by looking at someone’s profile and finding something in common to talk about.
     - [Discord](https://discord.com/) - there’s likely a discord channel dedicated to a given language or framework where you can ask questions and get help. You can sign up for Discord and search for what you are interested in e.g., NodeJS, Ruby on Rails, and request to join.
     - Open Source projects - when you have the skill set and confidence to contribute to open-source projects, you will be working directly with project maintainers and contributors. It is a great way to connect with other developers while working towards a common good.
+    - [How to Network: a Guide for Remote Software Developers & Engineers](https://arc.dev/developer-blog/how-to-network-as-remote-developer/) - covers how to build and maintain a network when the people you work with are not in the same room.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What is a professional network?](#what-is-a-professional-network)
-- [Why is a professional network useful?](#why-is-a-professional-network-useful)
-- [How can you build a professional network?](#build-a-professional-network)
-- [How can you maintain your professional network?](#maintain-your-network)
-
-### Additional resources
-
-This section contains helpful links to related content. It isn't required, so consider it supplemental.
-
-- [How to use LinkedIn as a developer to get a job in tech](https://www.youtube.com/watch?v=SG5Sb5WTV_g)
-- [How to Network: a Guide for Remote Software Developers & Engineers](https://arc.dev/developer-blog/how-to-network-as-remote-developer/)
-- [First ruby friend](https://firstrubyfriend.org): people on the ruby path can find free mentorship from friendly volunteers here.

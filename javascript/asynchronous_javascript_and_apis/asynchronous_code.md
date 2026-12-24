@@ -70,7 +70,7 @@ Of course, there are many more occasions where one would want to use Promises be
 
 <div class="lesson-content__panel" markdown="1">
 
-1. Read the [section on callbacks in the Art of Node article](https://github.com/maxogden/art-of-node#callbacks), which explains how callbacks handle asynchronous operations.
+1. Read the [section on callbacks in the Art of Node article](https://github.com/max-mapper/art-of-node#callbacks), which explains how callbacks handle asynchronous operations.
 1. Read this [Promises article](https://davidwalsh.name/promises). It's a good starting place and it's short and to the point.
 1. Watch this [video about promises](https://youtu.be/DHvZLI7Db8E).  It's a good place to get a feel for how one might actually use promises in the wild.
 1. Watch this [video titled "What is Event Loop?"](https://www.youtube.com/watch?v=8aGhZQkoFbQ) to understand how asynchronous code works in JavaScript.
@@ -79,12 +79,3 @@ Of course, there are many more occasions where one would want to use Promises be
 1. Read this [promise basics article](https://javascript.info/promise-basics), which is an excellent resource for beginners.
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What is a callback?](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)
-- [What is a promise?](#promises)
-- [When should you use promises over callbacks?](https://www.geeksforgeeks.org/javascript/what-to-understand-callback-and-callback-hell-in-javascript/)
-- [What does the `.then()` function do?](https://davidwalsh.name/promises)

@@ -96,7 +96,7 @@ This gives us much more scope to control what users input.
 
 Just like we often need to control the length of text-based form controls, there will be many situations where we will want to control the range of values users can enter into number based form controls.
 
-We can do this with the min and max attributes, which allows us to set the lower and upper bounds of the value entered into the form control. The min and max attributes only work with number-based form controls such as the number, dates and time inputs. You can view the complete list of supported elements on [MDN's documentation on the `max` attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/max#syntax).
+We can do this with the `min` and `max` attributes, which allows us to set the lower and upper bounds of the value entered into the form control. The `min` and `max` attributes only work with number-based form controls such as the number, dates and time inputs. You can view the complete list of supported elements on [MDN's documentation on the `max` attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/max#syntax).
 
 Some real-world use cases for using these validations would be limiting the quantity on a product order form or choosing the number of passengers on a flight booking form.
 
@@ -221,13 +221,3 @@ It's also worth noting client-side validations are not a silver bullet for ensur
 1. Look through this X thread of the [do’s and don’ts for form validation UX](https://threadreaderapp.com/thread/1400388896136040454.html).
 
 </div>
-
-### Knowledge check
-
-The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
-
-- [What does the `required` validation do?](#required-validation)
-- [What validations can you use for checking text length?](#text-length-validations)
-- [How can you validate the minimum and maximum of numeric inputs?](#number-range-validations)
-- [What can you use the pattern validation for?](#pattern-validations)
-- [What pseudo CSS selectors are available for styling valid and invalid inputs?](#styling-validations)

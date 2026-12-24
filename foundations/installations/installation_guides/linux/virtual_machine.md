@@ -16,11 +16,11 @@ Once you have completed these instructions, **you are expected to work entirely 
 
 #### Step 1.1: Download VirtualBox
 
-[Download VirtualBox for Windows hosts version 7.2.4 (last known working version)](https://download.virtualbox.org/virtualbox/7.2.4/VirtualBox-7.2.4-170995-Win.exe).
+[Download VirtualBox for Windows hosts version 7.2.22 (last known working version)](https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe).
 
 #### Step 1.2: Download Xubuntu
 
-There are thousands of distributions of Linux out there, but Ubuntu is undoubtedly one of the most popular and user friendly. When installing Linux on a VM, we recommend downloading Xubuntu, which is a lightweight flavor of Ubuntu. Xubuntu uses the same base software as Ubuntu but has a desktop environment that requires fewer computer resources and is therefore ideal for virtual machines. Click on the `Direct Downloads` button on the [24.04 release page for Xubuntu](https://xubuntu.org/release/24.04/), find your nearest server location and click on it. There are a few files listed here, download the one ending in `.iso`, which will also be the largest one (around 4 gigabytes). If you find the download speed slow, you can download the [Xubuntu `.iso` directly from the official Ubuntu image server](https://cdimage.ubuntu.com/xubuntu/releases/noble/release/), as the previous link points to a US-based server.
+There are thousands of distributions of Linux out there, but Ubuntu is undoubtedly one of the most popular and user friendly. When installing Linux on a VM, we recommend downloading Xubuntu, which is a lightweight flavor of Ubuntu. Xubuntu uses the same base software as Ubuntu but has a desktop environment that requires fewer computer resources and is therefore ideal for virtual machines. Click on the `Direct Downloads` button on the [24.04 release page for Xubuntu](https://xubuntu.org/release/24.04/), find your nearest server location and click on it. There are a few files listed here, download the one named `xubuntu-24.04.5-desktop-amd64.iso` (around 5 gigabytes). If you find the download speed slow, you can download the [Xubuntu `.iso` directly from the official Ubuntu image server](https://cdimage.ubuntu.com/xubuntu/releases/noble/release/), as the previous link points to a US-based server. Wherever you download it from, make sure you get this exact file, as older versions with similar names may be listed next to it.
 
 If you reach the download page and are unsure about what version to choose, it is recommended that you pick the Long-Term Support (LTS) version 24.04 (Noble Numbat). You may be tempted to choose a more recent release, but this version is tried and tested by the Odin Project community and therefore the most reliable option for the purposes of this curriculum.
 
@@ -53,7 +53,11 @@ As the software installs, the progress bar might appear to be stuck; just wait f
 
 #### Step 2.2: New Virtual Machine
 
-Now that you have VirtualBox installed, launch the program. Once open, you should see the start screen. Click on the **New** button to create a virtual operating system.
+Now that you have VirtualBox installed, launch the program. Once open, you should see the start screen. Click on Settings, and select Expert. Then return to the start screen.
+
+![VirtualBox settings & Expert mode](../../installations/imgs/virtualbox_expert.png)
+
+Click on the **New** button to create a virtual operating system.
 
 ![VirtualBox start screen](../../installations/imgs/03_start_screen.png)
 
@@ -119,6 +123,17 @@ You should find yourself back on the start screen. Click the **Start** button wi
 
 ![Start screen with the start button highlighted](../../installations/imgs/10_start_screen_start_button.png)
 
+> [!NOTE]
+> **Virtualization error when starting the VM**
+>
+> If you get an error like the one below after clicking **Start**, instead of the VM window opening, it means virtualization is turned off on your computer:
+>
+> ![Error message saying virtualization is disabled](../../installations/imgs/10_virtualization_error.png)
+>
+> Look for the line that names your CPU's virtualization feature. On AMD it may say `AMD-V is disabled in the BIOS`, and on Intel it may say `VT-x is disabled in the BIOS`.
+>
+> To fix it, [enable virtualization in your computer's BIOS/UEFI settings](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-troubleshooting-enabling_intel_vt_x_and_amd_v_virtualization_hardware_extensions_in_bios). If those steps don't match what you see, try these [alternative instructions for enabling virtualization in BIOS/UEFI settings](https://wiki.2n.com/faqac/en/virtualizace-vt-x-amd-v-povoleni-virtualizace-na-vasem-pocitaci-pro-spusteni-2n-access-commander-100572533.html). The setting is usually called `SVM Mode` on AMD CPUs and `Intel Virtualization Technology` (sometimes `VT-x`) on Intel CPUs, though the exact name and location depend on your manufacturer. Save your changes, let your computer restart, then click **Start** again and continue with the installation.
+
 A new window should appear that shows some images to indicate that you are loading an Oracle Virtual Machine. It will then transition to a start screen for Xubuntu called the GRUB Boot Menu. By default you have 30 seconds to choose an option by using the arrow keys and selecting via Enter. Typically the default option selected is the one you want, and in this case it's **Try or Install Xubuntu**. If you choose the wrong option just end the VM by clicking File and Close, or hitting the X button, and choosing **Power off the machine**.
 
 And yes, the screen will be small at this point. We will fix that later.
@@ -181,7 +196,7 @@ The next few screens will go by automatically during the installation process. T
 
 ![Installer progress](../../installations/imgs/23_installation_in_progress.png)
 
-Once you have reached this screen that signals the installation has been successfully completed. You are now being prompted to exit your live desktop environment so you can boot your newly installed Xubuntu OS on your VM. Click **Restart now** to continue the process. If you end up clicking Continue testing and wish to continue, just click the ![Whisker Icon](../../installations/imgs/00_whisker_icon.png), click Log Out, and then click Restart. After restarting and you end up sitting on a black screen for a long time please have some patience. If it goes longer than 10 minutes then please close the VM and start again manually.
+Once you have reached this screen that signals the installation has been successfully completed. You are now being prompted to exit your live desktop environment so you can boot your newly installed Xubuntu OS on your VM. Click **Restart now** to continue the process. If you end up clicking Continue testing and wish to continue, just click the ![Whisker Icon](../../installations/imgs/00_whisker_icon.png), click Log Out, and then click Restart. After restarting and you end up sitting on a black screen for a long time, click inside the VM window and press <kbd>Enter</kbd>, as the installer may be waiting for you to confirm that the installation media has been removed. If nothing happens, please have some patience. If it goes longer than 10 minutes then please close the VM and start again manually.
 
 ![Installation complete](../../installations/imgs/24_installation_complete.png)
 
@@ -269,9 +284,9 @@ You should also have less performance issues overall and should now be ready to 
 
 ![ISO Eject Button](../../installations/imgs/35_iso_eject_button.png)
 
-### Step 4: Understand your new VM
+### Step 5: Understand your new VM
 
-#### Step 4.1: Close TOP in the Windows browser and open the website in your VM
+#### Step 5.1: Close TOP in the Windows browser and open the website in your VM
 
 From now on, stick with The Odin Project (TOP) website within your VM and follow the Linux instructions provided. The curriculum will often require you to copy and paste code between the lesson and your coding space, as well as the terminal. This won't work smoothly if you switch between the VM and Windows because they are entirely separate environments.
 
@@ -294,6 +309,8 @@ Here are some tips to help you get started in a virtual environment:
 #### Frequent issues/questions
 
 - If upon trying to start the VM you only get a black screen, close and `power off` the VM, click **Settings -> Display** in VirtualBox and make sure **Enable 3D Acceleration** is UNCHECKED, and Video memory is set to **AT LEAST 128MB**.
+- If clicking **Install Xubuntu** shows a "Launch Error" mentioning `ubuntu-desktop-bootstrap`, close and `power off` the VM, click **Settings -> Display** in VirtualBox and make sure Video memory is set to **AT LEAST 128MB**, then start the VM again.
+- If audio in your VM crackles, close and `power off` the VM, click **Settings -> Audio** in VirtualBox and set **Audio Controller** to **Intel HD Audio**.
 - Running out of space? Look at these [instructions for increasing VM disk space from the TOP Discord server](https://discord.com/channels/505093832157691914/690588860085960734/1015965403572351047).
 - Are you using a touchscreen? [Watch a video on how to enable touchscreen controls for VirtualBox](https://www.youtube.com/watch?v=hW-iyHHoDy4).
 
